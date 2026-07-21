@@ -206,12 +206,3 @@ Docker Compose
    ↓
 Application Deployment
 ```
-
-## Contributors
-
-- Oki Banaf
-- KADA 2026 Team
-
-## License
-
-This project is intended for educational and training purposes.
