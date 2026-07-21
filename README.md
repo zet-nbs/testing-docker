@@ -2,17 +2,6 @@
 
 This repository contains Docker-based applications and CI/CD experiments developed as part of the KADA (Korea-ASEAN Digital Academy) training program.
 
-## Repository Structure
-
-```text
-testing-docker/
-│
-├── lab-docker/
-│   └── catatan-app/
-│       ├── Dockerfile
-│       ├── docker-compose.yml
-│       ├── package.json
-│       ├── server.js
 │       └── ...
 │
 └── Jenkinsfile
